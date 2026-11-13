@@ -1,0 +1,45 @@
+/* Zyra Banking — tarjetas 3D + temas de color */
+.account-card[data-v-7db2fdf3] {
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 0.4s ease, box-shadow 0.3s ease, background 0.25s ease !important;
+  box-shadow: none;
+}
+
+.account-card[data-v-7db2fdf3].ob-tilting {
+  transition: transform 0.08s ease-out !important;
+  box-shadow: none;
+  z-index: 5;
+}
+
+.account-card[data-v-7db2fdf3].selected {
+  background: linear-gradient(45deg, #070707, var(--ob-card-accent, var(--primary-color))) !important;
+}
+
+.account-card[data-v-7db2fdf3].selected:before {
+  background: linear-gradient(45deg, #0a0a0a, color-mix(in srgb, var(--ob-card-accent, #ffffff) 45%, #111)) !important;
+}
+
+.account-card.ob-theme-magenta { --ob-card-accent: #ffffff; }
+.account-card.ob-theme-blue { --ob-card-accent: #2563ebf2; }
+.account-card.ob-theme-emerald { --ob-card-accent: #059669f2; }
+.account-card.ob-theme-gold { --ob-card-accent: #d97706f2; }
+.account-card.ob-theme-violet { --ob-card-accent: #7c3aedf2; }
+.account-card.ob-theme-cyan { --ob-card-accent: #0891b2f2; }
+.account-card.ob-theme-slate { --ob-card-accent: #64748bf2; }
+.account-card.ob-theme-crimson { --ob-card-accent: #dc2626f2; }
+.account-card.ob-theme-rose { --ob-card-accent: #aaaaaa; }
+.account-card.ob-theme-lime { --ob-card-accent: #65a30df2; }
+
+.account-card[data-v-5c3daa37].ob-theme-magenta .card-action,
+.account-card[data-v-5c3daa37].ob-theme-blue .card-action,
+.account-card[data-v-5c3daa37].ob-theme-emerald .card-action,
+.account-card[data-v-5c3daa37].ob-theme-gold .card-action,
+.account-card[data-v-5c3daa37].ob-theme-violet .card-action,
+.account-card[data-v-5c3daa37].ob-theme-cyan .card-action,
+.account-card[data-v-5c3daa37].ob-theme-slate .card-action,
+.account-card[data-v-5c3daa37].ob-theme-crimson .card-action,
+.account-card[data-v-5c3daa37].ob-theme-rose .card-action,
+.account-card[data-v-5c3daa37].ob-theme-lime .card-action {
+  background: var(--ob-card-accent) !important;
+}

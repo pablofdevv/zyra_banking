@@ -1,0 +1,102 @@
+/* Zyra Banking — sin resplandores + botones/menús sin esquema B/N duro */
+
+/* Quitar glows de texto */
+.menu-container *,
+.sidebar *,
+.atm-container *,
+#app * {
+  text-shadow: none !important;
+}
+
+/* Quitar auras / sombras brillantes */
+.menu-container,
+.menu-container .bg-wrapper,
+.sidebar,
+.action-item,
+.nav-button,
+.button,
+button,
+.account-card,
+.input-container,
+.bill-container,
+[class*="action"],
+[class*="btn"] {
+  box-shadow: none !important;
+}
+
+/* Mantener profundidad mínima sin glow blanco */
+.menu-container {
+  box-shadow: 0 1vh 2.5vh rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Botones de acción: acento monocromo, no borde blanco puro */
+.action-item,
+.nav-button,
+.button.active,
+[class*="action-item"] {
+  background: rgba(20, 20, 20, 0.92) !important;
+  border: 0.1vh solid rgba(255, 255, 255, 0.3) !important;
+  color: #f0f0f0 !important;
+  outline: none !important;
+  filter: none !important;
+}
+
+.action-item:hover,
+.nav-button:hover,
+[class*="action-item"]:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.85) !important;
+  color: #fff !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.action-item.disabled,
+.disabled {
+  opacity: 0.4 !important;
+  filter: none !important;
+}
+
+/* Tabs / menús laterales */
+.sidebar .navigation .nav-button,
+.sidebar-menu .item,
+[class*="nav-button"] {
+  background: rgba(15, 15, 15, 0.9) !important;
+  border: 0.1vh solid rgba(255, 255, 255, 0.2) !important;
+  color: #cccccc !important;
+}
+
+.sidebar .navigation .nav-button.selected,
+.sidebar .navigation .nav-button.active,
+[class*="nav-button"].selected,
+[class*="nav-button"].active {
+  background: rgba(255, 255, 255, 0.15) !important;
+  border-color: rgba(255, 255, 255, 0.9) !important;
+  color: #fff !important;
+}
+
+/* Inputs: borde suave monocromo, no blanco brillante */
+input,
+textarea,
+select,
+.input-container,
+[class*="input"] {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+  box-shadow: none !important;
+  caret-color: #ffffff !important;
+}
+
+/* Cabeceras magenta sin aura */
+[class*="header"],
+[class*="section-title"],
+.brand-accent {
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/* Iconos decorativos: sin blur glow exagerado en botones */
+.action-item .icon,
+.nav-button .icon {
+  filter: none !important;
+  text-shadow: none !important;
+}
